@@ -5,6 +5,7 @@ import { BreathingTool, type BreathingSettings } from '@/components/breathing-to
 import { RecommendationTool } from '@/components/recommendation-tool';
 import { Button } from '@/components/ui/button';
 import { Sparkles } from 'lucide-react';
+import { AdSenseUnit } from '@/components/adsense-unit';
 
 export default function Home() {
   const [isRecommendationOpen, setIsRecommendationOpen] = useState(false);
@@ -18,6 +19,9 @@ export default function Home() {
   return (
     <main className="flex min-h-screen w-full flex-col items-center justify-center bg-background p-4 sm:p-6 md:p-8">
       <div className="relative flex w-full max-w-2xl flex-col items-center gap-6">
+        {/* Example Ad Placement */}
+        <AdSenseUnit />
+
         <header className="text-center">
           <h1 className="font-headline text-4xl font-bold text-foreground md:text-5xl">
             BreatheEasy
