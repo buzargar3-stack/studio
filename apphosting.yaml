@@ -5,3 +5,9 @@ runConfig:
   # Increase this value if you'd like to automatically spin up
   # more instances in response to increased traffic.
   maxInstances: 1
+  serviceAccount: bref-st-studio-7946147173-8e49b@gcp-sa-apphosting.iam.gserviceaccount.com
+  environmentVariables:
+    GCLOUD_PROJECT: studio-7946147173-8e49b
+    FIREBASE_APP_ID: 1:755348630572:web:a65877eced1d9638c27589
+requiredApis:
+  - gcp-cloud-run
